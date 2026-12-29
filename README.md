@@ -1,19 +1,29 @@
-# Hi, I'm Darshan 👋
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/statement-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/statement-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/statement-dark.svg">
+  <img src="assets/statement-light.svg" width="100%" alt="Darshan Yeole. I build agents that do one job, inside limits.">
+</picture>
 
-Developer based in Sweden, building testable, observable AI agents and agentic tooling in Python.
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/trace-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/trace-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/trace-dark.svg">
+  <img src="assets/trace-light.svg" width="100%" alt="Five projects drawn as spans in an agent trace, each with the guard that keeps it in check.">
+</picture>
 
-## Featured projects
+I build AI agents and the tooling around them, mostly in Python. Each project below does one job and has something that keeps it in check.
 
-- **[agentkit](https://github.com/sagaryeole/agentkit)**: Python toolkit for building AI agents you can test, observe and bound: evals, tracing, budgets, tool approvals, MCP.
-- **[ai-task-orchestrator](https://github.com/sagaryeole/ai-task-orchestrator)**: Run AI coding backlogs unattended with provider failover (Claude Code, Codex, Copilot), verification gates, and zero telemetry.
-- **[agentic-ai-tutorials](https://github.com/sagaryeole/agentic-ai-tutorials)**: Hands-on tutorials for agentic AI with Google ADK and LangChain/LangGraph, runnable on Gemini or local models.
-- **[InvestingAwesomely-IAOS](https://github.com/sagaryeole/InvestingAwesomely-IAOS)**: Vendor-neutral, explainable investment operating system.
-- **[crypto-paper-trading](https://github.com/sagaryeole/crypto-paper-trading)**: Paper-trading simulator with live crypto market data (FastAPI + React).
+### Projects
 
-## Focus areas
+- **[agentkit](https://github.com/sagaryeole/agentkit)**: a Python toolkit for building agents. Side effects need approval, and every run has a budget for steps, tokens, cost and time.
+- **[ai-task-orchestrator](https://github.com/sagaryeole/ai-task-orchestrator)**: runs AI coding backlogs unattended across Claude Code, Codex and Copilot. Verification gates check the work before a task is marked complete.
+- **[PG-Studio](https://github.com/sagaryeole/PG-Studio)**: a fast PostgreSQL browser that runs on your machine. Every query runs in a read-only transaction. [See the site](https://sagaryeole.github.io/PG-Studio/).
+- **[agentic-ai-tutorials](https://github.com/sagaryeole/agentic-ai-tutorials)**: 50 small Google ADK agents, each adding one idea, with a LangChain and LangGraph port in progress. Evals and tests are included.
+- **[crypto-paper-trading](https://github.com/sagaryeole/crypto-paper-trading)**: a trading simulator on live Coinbase and Binance data. It trades paper money only.
 
-AI agents · LLM evaluation · observability · developer tooling · Python
+Also: **[InvestingAwesomely-IAOS](https://github.com/sagaryeole/InvestingAwesomely-IAOS)**, a written specification for consistent, explainable investment decisions.
 
-## Connect
+### Connect
 
 [LinkedIn](https://se.linkedin.com/in/darshan-yeole-62a48821)
